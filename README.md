@@ -6,6 +6,6 @@
 
 💬 У меня в репозиториях можешь встретить корреляции SIEM, баш скрипты для автоматизации, YARA-правила и другие небольшие пет-проекты.
 
-<img src="https://github.com/SaiderN/SaiderN/blob/main/gif_1765125216.gif" height="150" alt = "center"/></h1>
+<img src="https://github.com/SaiderN/SaiderN/blob/main/gif_1765125216.gif" height="170" alt = "center"/></h1>
 
-
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=Специалист+информационной+безопасности)](https://git.io/typing-svg)
